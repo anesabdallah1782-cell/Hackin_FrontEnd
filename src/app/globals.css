@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Colours taken from the UI_UX mockups */
+@theme {
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand: #65a75d; /* header, footer, form cards */
+  --color-mint: #7be097; /* Account button, titles, inputs */
+  --color-forest: #144425; /* dark text on mint */
+  --color-pine: #114f3a; /* login / sign up text */
+  --color-sage: #a3ca9e; /* login card */
+  --color-paper: #f7faf4; /* login inputs */
+  --color-card: #e7f6e5; /* event cards */
+  --color-muted: #92a390; /* small labels */
+  --color-ink: #031002; /* body text on cards */
+  --color-lime: #6ab800; /* Register Now */
+  --color-table-head: #277542;
+  --color-table-row: #ecf1db;
+  --color-upload: #b8dec3;
+  --color-placeholder: #565656;
+  --color-danger: #ff0000;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Horizontal event strip on the home page */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
