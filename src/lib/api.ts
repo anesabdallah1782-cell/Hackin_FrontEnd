@@ -1,4 +1,5 @@
 import type {
+  AttendeeList,
   EventCreate,
   EventDetail,
   EventRead,
@@ -8,6 +9,7 @@ import type {
   SuggestionStatus,
   TokenPair,
   User,
+  VerifyAttendanceResult,
   Wilaya,
 } from "./types";
 
@@ -148,6 +150,9 @@ export const api = {
   createEvent: (data: EventCreate) => request<EventRead>("/events", { method: "POST", json: data }),
   registerForEvent: (id: string) => request<unknown>(`/events/${id}/register`, { method: "POST" }),
   cancelRegistration: (id: string) => request<unknown>(`/events/${id}/cancel-registration`, { method: "POST" }),
+  attendees: (id: string) => request<AttendeeList>(`/events/${id}/attendees`),
+  verifyAttendance: (id: string, userIds: string[]) =>
+    request<VerifyAttendanceResult>(`/events/${id}/verify-attendance`, { method: "POST", json: { user_ids: userIds } }),
 
   leaderboard: (query: Query) => request<LeaderboardResponse>("/leaderboard", { query, auth: false }),
 

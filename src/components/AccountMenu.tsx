@@ -45,6 +45,13 @@ export function AccountMenu({ user, onClose }: { user: User; onClose: () => void
           >
             Citizens requests
           </Link>
+          <Link
+            href="/check-in"
+            onClick={onClose}
+            className="rounded-[20px] bg-mint px-5 py-2.5 text-base font-semibold text-forest hover:brightness-95"
+          >
+            Check-in
+          </Link>
         </div>
       )}
 

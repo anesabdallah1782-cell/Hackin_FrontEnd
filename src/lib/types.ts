@@ -78,6 +78,37 @@ export interface EventCreate {
   points_reward: number;
 }
 
+export interface Attendee {
+  registration_id: string;
+  user_id: string;
+  full_name: string;
+  email: string;
+  phone: string | null;
+  wilaya: string;
+  commune: string | null;
+  status: RegistrationStatus;
+  registered_at: string;
+  verified_by: string | null;
+  verified_at: string | null;
+}
+
+export interface AttendeeList {
+  event_id: string;
+  max_participants: number;
+  counts: Record<RegistrationStatus, number>;
+  items: Attendee[];
+}
+
+export interface VerifyAttendanceResult {
+  event_id: string;
+  points_per_attendee: number;
+  verified: string[]; // newly confirmed, points awarded
+  already_verified: string[];
+  marked_no_show: string[];
+  skipped: { user_id: string; reason: string }[];
+  total_points_awarded: number;
+}
+
 export interface LeaderboardEntry {
   rank: number;
   user_id: string;
