@@ -5,7 +5,7 @@ export function AuthLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex min-h-screen flex-1">
       <section className="flex w-full flex-col items-center bg-brand px-5 pb-16 lg:w-1/2">
-        <h1 className="mt-[112px] text-[32px] font-extrabold text-forest">Welcome to</h1>
+        <h1 className="mt-[112px] text-[32px] font-extrabold text-forest">Welcome to Eco-Events</h1>
         <div className="mt-[90px] w-full max-w-[415px] rounded-[40px] bg-sage px-[30px] py-8">{children}</div>
       </section>
       <section className="relative hidden w-1/2 lg:block">
